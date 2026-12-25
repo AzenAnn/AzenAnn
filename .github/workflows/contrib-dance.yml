@@ -1,0 +1,39 @@
+name: Dancing contribution chart
+
+on:
+  schedule:
+    - cron: "17 16 * * *"   # every day 00:17 Beijing time
+  workflow_dispatch:         # run by hand from the Actions tab
+  push:
+    branches: [main]
+    paths: ["scripts/gen_contrib.py", ".github/workflows/contrib-dance.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate assets/contrib-dance.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gen_contrib.py --user "${{ github.repository_owner }}" --out assets/contrib-dance.svg
+
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898233+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-dance.svg
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore: refresh contribution rhythm"
+            git push
+          fi
