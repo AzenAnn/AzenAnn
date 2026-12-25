@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="AzenAnn contribution rhythm">
-  <title>AzenAnn: 307 contributions in the last year</title>
+  <title>AzenAnn: 309 contributions in the last year</title>
   <style>
     .bar { transform-box: fill-box; transform-origin: 50% 100%;
             animation: d1 1.8s ease-in-out infinite; }
@@ -30,9 +30,9 @@
       <rect width="5" height="20" rx="2.5" y="-15" fill="#2563EB"/>
       <text x="14" font-size="17" font-weight="700" fill="#1F2328">contribution rhythm<tspan class="cur" fill="#10B981">_</tspan></text>
     </g>
-    <text x="860" y="34" text-anchor="end" font-size="26" font-weight="700" fill="#9333EA">307</text>
+    <text x="860" y="34" text-anchor="end" font-size="26" font-weight="700" fill="#9333EA">309</text>
     <text x="860" y="56" text-anchor="end" font-size="11.5" fill="#6B7280">contributions in the last year</text>
-    <text x="40" y="56" font-size="11.5" fill="#6B7280">longest streak 10 d  ·  current streak 0 d  ·  active days 67  ·  best day 14 (Sep 11)</text>
+    <text x="40" y="56" font-size="11.5" fill="#6B7280">longest streak 10 d  ·  current streak 1 d  ·  active days 68  ·  best day 14 (Sep 11)</text>
   </g>
 
   <g id="bars" fill="url(#flow)">
@@ -88,7 +88,7 @@
     <rect class="bar m2" style="animation-delay:1.89s" x="800.90" y="217.80" width="9.90" height="4.20" rx="4.95" opacity=".28"><title>week of Nov 29, 2026: 0 contributions</title></rect>
     <rect class="bar m3" style="animation-delay:1.80s" x="816.37" y="168.43" width="9.90" height="53.57" rx="4.95"><title>week of Dec 06, 2026: 8 contributions</title></rect>
     <rect class="bar" style="animation-delay:1.71s" x="831.84" y="217.80" width="9.90" height="4.20" rx="4.95" opacity=".28"><title>week of Dec 13, 2026: 0 contributions</title></rect>
-    <rect class="bar m2" style="animation-delay:1.62s" x="847.31" y="217.80" width="9.90" height="4.20" rx="4.95" opacity=".28"><title>week of Dec 20, 2026: 0 contributions</title></rect>
+    <rect class="bar m2" style="animation-delay:1.62s" x="847.31" y="191.71" width="9.90" height="30.29" rx="4.95"><title>week of Dec 20, 2026: 2 contributions</title></rect>
   </g>
   <g mask="url(#reflect)">
     <use href="#bars" transform="translate(0 448) scale(1 -1)"/>
